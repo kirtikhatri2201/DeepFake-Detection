@@ -133,9 +133,9 @@ RA-MDN-Deepfake-Detection/
 
 ## Project Resources
 
-- **Kaggle Notebook:** [Add Kaggle Notebook Link]
-- **Dataset:** [Add Kaggle Dataset Link]
-- **Research Paper:** Available in the `research_paper` folder.
+- **Kaggle Notebook
+- **Dataset:** :- https://www.kaggle.com/datasets/xdxd003/ff-c23
+-  **Research Paper:** Available in the `research_paper` folder.
 - **Project Report:** Available in the `report` folder.
 - **Presentation:** Available in the `presentation` folder.
 
